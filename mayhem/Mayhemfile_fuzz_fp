@@ -1,0 +1,9 @@
+project: savantenvs/dynarmic
+target: fuzz_fp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_fp/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_fp
+    libfuzzer: true
+    timeout: 20
